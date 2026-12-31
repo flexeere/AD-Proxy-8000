@@ -4,11 +4,8 @@ https://flexeere.com
 
 Auto install AD 3 proxy on following linux OS.
 
-* Ubuntu 14.04, 16.04, 18.04, 20.04, 22.04, 24.04
-* Debian 8, 9, 10, 11, 12
-* CentOS 7, 8
-* CentOS Steam 8, 9
-* AlmaLinux 8, 9
+* Ubuntu 24.04
+* Debian 13
 
 * Port : 8000
 
@@ -18,14 +15,7 @@ Auto install AD 3 proxy on following linux OS.
 To install, run the script
 
 ```
-wget https://raw.githubusercontent.com/flexeere/AD-Proxy/main/squid3-install.sh -O squid3-install.sh
-bash squid3-install.sh
+wget https://raw.githubusercontent.com/flexeere/AD-Proxy-8000/main/Ghost-Single-User-Proxy.sh -O Ghost-Single-User-Proxy.sh
+bash Ghost-Single-User-Proxy.sh
 ```
 
-# Create Proxy Users
-
-To create users, run
-
-```
-adv-add-user
-```
